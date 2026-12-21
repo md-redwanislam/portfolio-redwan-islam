@@ -1,0 +1,41 @@
+
+# Yarn
+.yarn
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+#!.yarn/cache
+.pnp.*
+.pnp
+.pnp.js
+
+# Dependencies
+node_modules
+
+# Database
+DB_Query
+
+# Testing
+/coverage
+
+# Production
+build
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Miscellaneous
+.DS_Store
+.idea
+.editorconfig
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
